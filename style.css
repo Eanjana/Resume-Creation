@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 30px;
+  font-size: 13px;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.5;
+  background-color: #f4f4f4;
+}
+.main {
+  width: 45%;
+  margin: auto;
+  padding: 35px;
+  background-color: white;
+}
+
+h1,
+h4 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.heading h1 {
+  font-size: 50px;
+  letter-spacing: 2px;
+  margin: 0;
+}
+h4 {
+  font-size: 16px;
+}
+.contact p,
+.contact a {
+  font-size: 13px;
+  margin: 2px 0;
+}
+
+p,
+li,
+span {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.933);
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+.experience h4{
+    margin-bottom: 10px;
+}
+.education h4{
+    margin-bottom: 10px;
+}
+
+.social-links {
+  font-size: 14px;
+  margin-top: 2px;
+  font-family: "Roboto", sans-serif;
+}
+
+.social-links a {
+  color: rgb(52, 97, 186);
+  text-decoration: underline;
+}
+
+hr {
+  border-top: 1.5px solid black;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+.edu-row,
+.exp-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  line-height: 20px;
+}
+.edu-row{
+    margin-bottom: 8px;
+}
+
+.education p {
+  margin: 12px;
+}
+
+.experience p {
+  margin: 12px;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+.edu-date,
+.exp-date {
+  font-weight: 700;
+}
+
+/* footer */
+
+.footer {
+  display: flex;
+  gap: 30px;
+}
+
+.vertical-line {
+  background-color: black;
+  width: 1px;
+}
